@@ -2,9 +2,7 @@
 
 <!-- What does this change and why? Keep it short. -->
 
-## Jira
-
-[JIRA-XXXX]
+Related to [TICKET-XXXX]
 
 ## Type of change
 
